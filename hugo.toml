@@ -60,7 +60,7 @@ name = "Eventos"
 url = "/events"
 
 [[params.menu]]
-name = "Sobre nosotros"
+name = "Nosotros"
 url = "/nosotros"
 
 # Syntax highlight on code blocks
