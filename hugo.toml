@@ -1,3 +1,66 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = 'https://mockcafe.mx/'
+languageCode = 'es-mx'
+title = 'Mock Café'
+theme = 'typo'
+
+[taxonomies]
+tag = 'tags'
+
+[params]
+# Meta description
+description = "El café más programado de Chihuahua Capital"
+
+# Appearance settings
+theme = 'auto'
+colorPalette = 'default'
+hideHeader = false
+
+# Intro on main page, content is markdown
+homeIntroTitle = 'Bienvenidos al Mock Café'
+homeIntroContent = """
+Estamos ubicados en la Plaza Rejón, local 314. Ofrecemos un lugar para platicar, trabajar, escribir y sobre todo programar.
+Pregunta por nuestro descuento para estudiantes
+"""
+
+# Collection to display on home
+homeCollectionTitle = 'Publicaciónes'
+homeCollection = 'posts'
+
+# Lists parameters
+paginationSize = 100
+listSummaries = true
+listDateFormat = '2 Jan 2006'
+
+# Breadcrumbs
+[params.breadcrumbs]
+enabled = true
+showCurrentPage = true
+home = "Inicio"
+
+# Social icons
+[[params.social]]
+name = "medium"
+url = "https://medium.com/@mockcafe"
+
+[[params.social]]
+name = "github"
+url = "https://github.com/mockcafe"
+
+# Main menu pages
+[[params.menu]]
+name = "Inicio"
+url = "/"
+
+[[params.menu]]
+name = "Publicaciónes"
+url = "/posts"
+
+[[params.menu]]
+name = "Sobre nosotros"
+url = "/nosotros"
+
+# Syntax highlight on code blocks
+[markup]
+[markup.highlight]
+style = 'algol'
+
