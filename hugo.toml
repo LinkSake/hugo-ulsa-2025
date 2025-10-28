@@ -23,13 +23,17 @@ Pregunta por nuestro descuento para estudiantes
 """
 
 # Collection to display on home
-homeCollectionTitle = 'Publicaciónes'
-homeCollection = 'posts'
+homeCollectionTitle = 'Eventos'
+homeCollection = 'events'
 
 # Lists parameters
 paginationSize = 100
 listSummaries = true
 listDateFormat = '2 Jan 2006'
+
+# Footer
+showFooter = true
+footerContent = "Hecho con <3 en **CUU**"
 
 # Breadcrumbs
 [params.breadcrumbs]
@@ -39,12 +43,12 @@ home = "Inicio"
 
 # Social icons
 [[params.social]]
-name = "medium"
-url = "https://medium.com/@mockcafe"
+name = "instagram"
+url = "https://instagram.com/@mockcafe"
 
 [[params.social]]
-name = "github"
-url = "https://github.com/mockcafe"
+name = "facebook"
+url = "https://facebook.com/mockcafe"
 
 # Main menu pages
 [[params.menu]]
