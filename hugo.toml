@@ -11,9 +11,9 @@ tag = 'tags'
 description = "El café más programado de Chihuahua Capital"
 
 # Appearance settings
-theme = 'auto'
+theme = 'light'
 colorPalette = 'default'
-hideHeader = false
+hideHeader = true
 
 # Intro on main page, content is markdown
 homeIntroTitle = 'Bienvenidos al Mock Café'
@@ -52,8 +52,12 @@ name = "Inicio"
 url = "/"
 
 [[params.menu]]
-name = "Publicaciónes"
+name = "Posts"
 url = "/posts"
+
+[[params.menu]]
+name = "Eventos"
+url = "/events"
 
 [[params.menu]]
 name = "Sobre nosotros"
